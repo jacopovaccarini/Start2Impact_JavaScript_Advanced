@@ -1,2 +1,5 @@
-// ignora file .env
+# ignora file .env
 .env
+
+# dipendenze installate con npm install
+node_modules/
